@@ -1,0 +1,18 @@
+{
+  "agent-context-resolver": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "/home/_404/src/lattice/.codex/plugins/agent-context-resolver/scripts/agent-context-resolver-hook",
+        "timeout": 10
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "/home/_404/src/lattice/.codex/plugins/agent-context-resolver/scripts/agent-context-resolver-hook",
+        "timeout": 10
+      }
+    ]
+  }
+}
